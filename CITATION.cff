@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Gap map and electro-optic tuning of Bragg stacks"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Sun"
+        given-names: "X. W."
+      - family-names: "Shum"
+        given-names: "P."
+      - family-names: "Yu"
+        given-names: "M. B."
+      - family-names: "Doan"
+        given-names: "M. T."
+    title: "One-Dimensional Anisotropic Photonic Crystal with Tunable Band Gap"
+    journal: "J. Opt. Soc. Am. B"
+    volume: 23
+    start: "159"
+    year: 2006
+    doi: "10.1364/JOSAB.23.000159"
